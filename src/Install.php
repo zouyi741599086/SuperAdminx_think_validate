@@ -1,5 +1,5 @@
 <?php
-namespace SuperAdminx\think_validate;
+namespace superadminx\think_validate;
 
 class Install
 {

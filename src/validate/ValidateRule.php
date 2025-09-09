@@ -10,7 +10,7 @@
 // +----------------------------------------------------------------------
 declare (strict_types = 1);
 
-namespace SuperAdminx\think_validate\validate;
+namespace superadminx\think_validate\validate;
 
 /**
  * Class ValidateRule

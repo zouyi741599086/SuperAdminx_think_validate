@@ -1,13 +1,15 @@
-# SuperAdminx_think_validate
+# superadminx_think_validate
 
 
-基于thinkphp validate全功能版，用于webman框架的validate数据验证器，支持unquire唯一性验证(基于TP Db类)
+基于thinkphp validate全功能版，用于webman框架的validate数据验证器，
+- 支持unquire唯一性验证(基于TP Db类)
+- validate函数变为 think_validate函数
 
 用法完全跟tp验证一致,更多参考[ThinkPHP的验证章节](https://doc.thinkphp.cn/v8_0/validator.html)
 
 ## 安装
 ~~~
-composer require SuperAdminx/think_validate
+composer require superadminx/think_validate
 ~~~
 
 ## 用法
@@ -17,7 +19,7 @@ composer require SuperAdminx/think_validate
 ```php
 namespace app\validate;
 
-use SuperAdminx\think_validate\Validate;
+use superadminx\think_validate\Validate;
 
 class UserValidate extends Validate
 {
@@ -52,14 +54,14 @@ class UserValidate extends Validate
 namespace app\controller;
 
 use app\validate\UserValidate;
-use SuperAdminx\think_validate\exception\ValidateException;
+use superadminx\think_validate\exception\ValidateException;
 
 class Index
 {
     public function index()
     {
         try {
-            validate(UserValidate::class)->check([
+            think_validate(UserValidate::class)->check([
                 'name'  => 'thinkphp',
                 'email' => 'thinkphp@qq.com',
             ]);

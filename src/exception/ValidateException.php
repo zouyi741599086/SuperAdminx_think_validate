@@ -10,7 +10,7 @@
 // +----------------------------------------------------------------------
 declare (strict_types = 1);
 
-namespace SuperAdminx\think_validate\exception;
+namespace superadminx\think_validate\exception;
 
 /**
  * 数据验证异常

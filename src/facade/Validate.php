@@ -9,7 +9,7 @@
 // | Author: liu21st <liu21st@gmail.com>
 // +----------------------------------------------------------------------
 
-namespace SuperAdminx\think_validate\facade;
+namespace superadminx\think_validate\facade;
 
 use think\Facade;
 
@@ -75,6 +75,6 @@ class Validate extends Facade
      */
     protected static function getFacadeClass()
     {
-        return 'think\Validate';
+        return 'superadminx\think_validate\Validate';
     }
 }

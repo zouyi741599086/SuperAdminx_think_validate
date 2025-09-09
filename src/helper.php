@@ -14,10 +14,10 @@ declare (strict_types = 1);
 // ThinkPHP 助手函数
 //-------------------------
 
-use SuperAdminx\think_validate\Validate;
-use SuperAdminx\think_validate\validate\ValidateRuleSet;
+use superadminx\think_validate\Validate;
+use superadminx\think_validate\validate\ValidateRuleSet;
 
-if (!function_exists('validate')) {
+if (!function_exists('think_validate')) {
     /**
      * 生成验证对象
      * @param string|array $validate      验证器类名或者验证规则数组
@@ -26,7 +26,7 @@ if (!function_exists('validate')) {
      * @param bool         $failException 是否抛出异常
      * @return Validate
      */
-    function validate($validate = '', array $message = [], bool $batch = false, bool $failException = true): Validate
+    function think_validate($validate = '', array $message = [], bool $batch = false, bool $failException = true): Validate
     {
         if (is_array($validate) || '' === $validate) {
             $v = new Validate();
