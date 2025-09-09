@@ -14,8 +14,8 @@ declare (strict_types = 1);
 // ThinkPHP 助手函数
 //-------------------------
 
-use SuperaAdminx\think_validate\Validate;
-use SuperaAdminx\think_validate\validate\ValidateRuleSet;
+use SuperAdminx\think_validate\Validate;
+use SuperAdminx\think_validate\validate\ValidateRuleSet;
 
 if (!function_exists('validate')) {
     /**

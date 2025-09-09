@@ -11,16 +11,16 @@
 // +----------------------------------------------------------------------
 declare(strict_types=1);
 
-namespace SuperaAdminx\think_validate;
+namespace SuperAdminx\think_validate;
 
 use BackedEnum;
 use Closure;
 use think\contract\Enumable;
-use SuperaAdminx\think_validate\exception\ValidateException;
+use SuperAdminx\think_validate\exception\ValidateException;
 use think\helper\Arr;
 use think\helper\Str;
-use SuperaAdminx\think_validate\validate\ValidateRule;
-use SuperaAdminx\think_validate\validate\ValidateRuleSet;
+use SuperAdminx\think_validate\validate\ValidateRule;
+use SuperAdminx\think_validate\validate\ValidateRuleSet;
 use UnitEnum;
 use think\facade\Db;
 

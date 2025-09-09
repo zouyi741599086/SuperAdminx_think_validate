@@ -9,7 +9,7 @@
 // | Author: liu21st <liu21st@gmail.com>
 // +----------------------------------------------------------------------
 
-namespace SuperaAdminx\think_validate\facade;
+namespace SuperAdminx\think_validate\facade;
 
 use think\Facade;
 
