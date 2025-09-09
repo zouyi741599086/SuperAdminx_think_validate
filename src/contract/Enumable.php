@@ -10,7 +10,7 @@
 // +----------------------------------------------------------------------
 declare(strict_types=1);
 
-namespace SuperaAdminx\think_validate\contract;
+namespace superadminx\think_validate\contract;
 
 /**
  * 枚举类接口
