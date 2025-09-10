@@ -5,7 +5,7 @@
 - 支持unquire唯一性验证(基于TP Db类)
 - validate函数变为 think_validate函数
 
-用法完全跟tp验证一致,更多参考[ThinkPHP的验证章节](https://doc.thinkphp.cn/v8_0/validator.html)
+用法完全跟tp验证一致,更多用法可以参考ThinkPHP开发手册的[验证章节](https://doc.thinkphp.cn/v8_0/validator.html)
 
 ## 安装
 ~~~
