@@ -53,13 +53,13 @@ if (!function_exists('think_validate')) {
     }
 }
 
-if (!function_exists('rules')) {
+if (!function_exists('think_rules')) {
     /**
      * 定义ValidateRuleSet规则集合
      * @param array    $rules     验证因子集
      * @return ValidateRuleSet
      */
-    function rules(array $rules): ValidateRuleSet
+    function think_rules(array $rules): ValidateRuleSet
     {
         return ValidateRuleSet::rules($rules);
     }
