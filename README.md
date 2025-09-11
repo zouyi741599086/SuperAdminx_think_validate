@@ -3,7 +3,14 @@
 
 基于thinkphp validate全功能版，用于webman框架的validate数据验证器，
 - 支持unquire唯一性验证(基于TP Db类)
+
+变化如下
+- 任何use的时候
+如use think\Validate; 变为use superadminx\think_validate\Validate;
+就是将use think变为use superadminx\think_validate
+
 - validate函数变为 think_validate函数
+因为安装webman/think-orm的时候，think-orm里面也会安装topthink/think-validate导致validate函数函数被占用，所以改了函数名
 
 用法完全跟tp验证一致,更多用法可以参考ThinkPHP开发手册的[验证章节](https://doc.thinkphp.cn/v8_0/validator.html)
 
@@ -47,7 +54,7 @@ class UserValidate extends Validate
 }
 ```
 
-验证器调用代码如下：
+>验证器调用代码如下：
 
 ```php
 <?php
